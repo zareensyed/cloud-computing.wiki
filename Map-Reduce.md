@@ -7,6 +7,9 @@
 ### HDFS (Hadoop Distributed File System)
 Optimized for reads, sequential writes and appends
 
+### YARN
+Apache YARN (Yet Another Resource Negotiator) is Hadoop’s cluster resource management system.
+
 ### Notes
 1. Use combiner function to reduce disk IO and network traffice (if reduce function is both commutative and associative)
 
