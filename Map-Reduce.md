@@ -5,7 +5,8 @@
 ![](https://cloud.githubusercontent.com/assets/2145176/11984371/a05c4496-a988-11e5-9ca2-2c4a79a51213.png)
 
 ### HDFS (Hadoop Distributed File System)
-Optimized for reads, sequential writes and appends
+- Optimized for reads, sequential writes and appends
+- Optimizes Throughput see: [Latency vs. Throughput](https://github.com/zareensyed/cloud-computing/wiki/Glossary/_edit#latency-vs-throughput)
 
 ### YARN
 Apache YARN (Yet Another Resource Negotiator) is Hadoop’s cluster resource management system.
