@@ -17,6 +17,7 @@ Apache YARN (Yet Another Resource Negotiator) is Hadoop’s cluster resource man
 
 ### Notes
 1. Use combiner function to reduce disk IO and network traffice (if reduce function is both commutative and associative)
+2. HDFS Block Caching can be done to optimize [2]
 
 ### References
 1. [IDE for writing and debugging Hadoop Jobs](http://stackoverflow.com/questions/15337464/ide-for-writing-and-running-hadoop-jobs)
