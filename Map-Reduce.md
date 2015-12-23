@@ -10,6 +10,7 @@
 - Not good for low latency applications 
 - Not good for a large number of small files as the "name node" stores filesystem metadata in memory. [2]
 - Not good for Multiple writers, arbitrary file modifications
+- An HDFS cluster has two types of nodes operating in a master−worker pattern: a namenode (the master) and a number of datanodes (workers). The namenode manages the filesystem namespace. It maintains the filesystem tree and the metadata for all thefiles and directories in the tree. 
 
 ### YARN
 Apache YARN (Yet Another Resource Negotiator) is Hadoop’s cluster resource management system.
