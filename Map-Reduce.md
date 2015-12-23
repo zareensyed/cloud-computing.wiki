@@ -9,6 +9,7 @@
 - Optimizes Throughput see: [Latency vs. Throughput](https://github.com/zareensyed/cloud-computing/wiki/Glossary/_edit#latency-vs-throughput)
 - Not good for low latency applications 
 - Not good for a large number of small files as the "name node" stores filesystem metadata in memory. [2]
+- Not good for Multiple writers, arbitrary file modifications
 
 ### YARN
 Apache YARN (Yet Another Resource Negotiator) is Hadoop’s cluster resource management system.
