@@ -17,6 +17,6 @@
 - Create an interactive container with tty support
     - ```$sudo docker run -i -t ubuntu /bin/bash```
 - Container hostname
-    -```X$: hostname```
+    - ```X$: hostname```
 - View hosts file
     - ```X$: cat /etc/hosts```
