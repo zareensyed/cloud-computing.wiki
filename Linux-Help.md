@@ -1,0 +1,2 @@
+- Check kernel version
+    -```uname -a```
