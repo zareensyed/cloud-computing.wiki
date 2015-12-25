@@ -31,6 +31,8 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - Images: Docker images are files with docker souce code
 - Containers: Containers are launched from images and can contain one or more running processes
 	
+### Docker Installation
+- https://docs.docker.com/engine/installation/ubuntulinux/
 
 ### Useful Commands:
 - List all commands available
