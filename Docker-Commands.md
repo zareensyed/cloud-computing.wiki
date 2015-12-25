@@ -1,4 +1,4 @@
-### Useful Commands:
+### General Commands:
 - Start Docker Service
     - ```sudo service docker start```
 - Verify Docker is installed correctly
@@ -11,5 +11,12 @@
     - ```$ docker help ```
 - Find docker run flags
     - ```$ docker run help ```
+
+### Container Related Commands
+
 - Create an interactive container with tty support
     - ```$sudo docker run -i -t ubuntu /bin/bash```
+- Container hostname
+    -```X$: hostname```
+- View hosts file
+    - ```X$: cat /etc/hosts```
