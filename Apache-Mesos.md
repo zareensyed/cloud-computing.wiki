@@ -4,6 +4,9 @@ Apache Mesos is an open-source cluster manager that was developed at the Univers
 ### Marathon (Elastically Scale Applications)
 Mesos is the foundation of Marathon framework. Marathon is a popular PaaS or container orchestration system scaling to thousands of physical servers. It is fully REST based and allows canary style deploys and deployment topologies. It's written in Scala and is highly available, elastic, and distributed.
 
+#### Marathon References
+1. http://www.lordofthejars.com/2015/04/apache-mesos-marathon-and-java-ee.html
+
 ### Zookeeper (Coordinating Distributed Services)
 ZooKeeper is a centralized service for maintaining configuration information, naming, providing distributed synchronization, and providing group services. All of these kinds of services are used in some form or another by distributed applications. 
 
