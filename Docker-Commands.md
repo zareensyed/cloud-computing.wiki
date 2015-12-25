@@ -20,3 +20,5 @@
     - ```X$: hostname```
 - View hosts file
     - ```X$: cat /etc/hosts```
+- Check container's processes
+    - ```X$: ps -aux```
