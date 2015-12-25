@@ -1,7 +1,7 @@
 ### SoftLayer vs AWS
 
 SoftLayer is a hosting provider. Some differences from AWS: [2]
-- It offers bare metal, non-virtualised servers, with some of them available on an hourly basis with a fixed configuration.
+- It offers **bare metal, non-virtualised servers**, with some of them available on an hourly basis with a fixed configuration.
 - The bare metal monthly servers can be provisioned with custom hardware configuration.
 - It focuses on Infrastructure-as-a-Service (IaaS) and doesn't have many Platform-as-a-Service (PaaS) features. Expect to run most of the services yourself. (They do offer OpenStack Swift object storage but I haven't tried)
 - It doesn't have software-defined networking like Amazon VPC, rather it has a internal and external VLANs.
