@@ -11,6 +11,8 @@
     - ```$ docker help ```
 - Find docker run flags
     - ```$ docker run help ```
+- Get List of all Containers (Stopped/Running)
+    - ```$ sudo docker ps -a```
 
 ### Container Related Commands
 
