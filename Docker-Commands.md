@@ -11,3 +11,5 @@
     - ```$ docker help ```
 - Find docker run flags
     - ```$ docker run help ```
+- Create an interactive container with tty support
+    - ```$sudo docker run -i -t ubuntu /bin/bash```
