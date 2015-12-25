@@ -34,9 +34,9 @@ Reference: http://pointful.github.io/docker-intro/#/13
 
 ### Useful Commands:
 - List all commands available
-    $ docker help 
+    - ```$ docker help ```
 - Find docker run flags
-    $ docker run help
+    - ```$ docker run help ```
 
 
 
