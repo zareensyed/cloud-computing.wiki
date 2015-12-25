@@ -15,5 +15,33 @@ into containers.
 ![](https://cloud.githubusercontent.com/assets/2145176/12004496/9fdd10be-ab2b-11e5-8149-0e393e35917b.png)
 Reference: http://pointful.github.io/docker-intro/#/13
 
+### Hypervisor vs Containers
+- Hypervisors virtualize hardware, containers work on top of single operating system
+- Hypervisor abstracts an entire device, containers just abstract the operating system kernel
+- Can run greater density of containers vs. VMs on hardware
+
+### Docker vs. AWS AMI [2]
+- Using snapshots is one way that companies would prep their deployments prior to Docker. It works, but the process is not as efficient or cost effective.
+- Speed: Launching a new Amazon instance is a lot slower than launching a Docker container (Time=$)
+- Cost: Extra AWS cost in storing your snapshots.
+- Maintainability: Using snapshots for this type of process takes too much time to maintain. Every time you need to make a change, your going to have to launch a new instance, make your changes, then create a new snapshot - When you create a new snapshot, you'll need to update your deployment tools to use the new AMI ID. It's not so bad when it's only one or two, but dozens/hundreds....
+- Code creep: It's hard to track the changes you've made to your snapshots. Especially if there is more than one admin making changes over several months/years.
+
+### Docker Terminology
+- Images: Docker images are files with docker souce code
+- Containers: Containers are launched from images and can contain one or more running processes
+	
+
+### Useful Commands:
+- List all commands available
+    $ docker help 
+- Find docker run flags
+    $ docker run help
+
+
+
 ### References
 1. http://www.amazon.com/The-Docker-Book-Containerization-virtualization-ebook/dp/B00LRROTI4
+2. https://forums.docker.com/t/how-would-you-differentiate-between-docker-vs-ec2-image/1235
+3. http://blog.scottlowe.org/2014/03/11/a-quick-introduction-to-docker/
+4. http://pointful.github.io/docker-intro/#/11
