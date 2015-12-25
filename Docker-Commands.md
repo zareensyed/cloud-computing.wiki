@@ -5,6 +5,8 @@
     - ```sudo docker run hello-world```
 - Check status of docker
     - ``` sudo docker status ```
+- Docker Information, basic configuration
+    - ```sudo docker info```
 - List all commands available
     - ```$ docker help ```
 - Find docker run flags
