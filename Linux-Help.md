@@ -1,3 +1,5 @@
 - Check kernel version
     - ```$ uname -a```
+- Find software installed
+    - ```$ whereis curl```
 - x
