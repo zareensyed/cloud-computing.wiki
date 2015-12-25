@@ -2,4 +2,5 @@
     - ```$ uname -a```
 - Find software installed
     - ```$ whereis curl```
-- x
+- Find which services are running
+    - ```$ service --status-all```
