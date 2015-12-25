@@ -27,6 +27,9 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - Maintainability: Using snapshots for this type of process takes too much time to maintain. Every time you need to make a change, your going to have to launch a new instance, make your changes, then create a new snapshot - When you create a new snapshot, you'll need to update your deployment tools to use the new AMI ID. It's not so bad when it's only one or two, but dozens/hundreds....
 - Code creep: It's hard to track the changes you've made to your snapshots. Especially if there is more than one admin making changes over several months/years.
 
+### Docker Containers
+- The container has a network, IP address, and a bridge interface to talk to the local host.
+
 ### Docker Terminology
 - Images: Docker images are files with docker souce code
 - Containers: Containers are launched from images and can contain one or more running processes
