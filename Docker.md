@@ -35,6 +35,10 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - https://docs.docker.com/engine/installation/ubuntulinux/
 
 ### Useful Commands:
+- Start Docker Service
+    - ```sudo service docker start```
+- Verify Docker is installed correctly
+    - ```sudo docker run hello-world```
 - List all commands available
     - ```$ docker help ```
 - Find docker run flags
