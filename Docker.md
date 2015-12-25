@@ -34,18 +34,6 @@ Reference: http://pointful.github.io/docker-intro/#/13
 ### Docker Installation
 - https://docs.docker.com/engine/installation/ubuntulinux/
 
-### Useful Commands:
-- Start Docker Service
-    - ```sudo service docker start```
-- Verify Docker is installed correctly
-    - ```sudo docker run hello-world```
-- List all commands available
-    - ```$ docker help ```
-- Find docker run flags
-    - ```$ docker run help ```
-
-
-
 ### References
 1. http://www.amazon.com/The-Docker-Book-Containerization-virtualization-ebook/dp/B00LRROTI4
 2. https://forums.docker.com/t/how-would-you-differentiate-between-docker-vs-ec2-image/1235
