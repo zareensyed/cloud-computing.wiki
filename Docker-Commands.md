@@ -1,0 +1,11 @@
+### Useful Commands:
+- Start Docker Service
+    - ```sudo service docker start```
+- Verify Docker is installed correctly
+    - ```sudo docker run hello-world```
+- Check status of docker
+    - ``` sudo docker status ```
+- List all commands available
+    - ```$ docker help ```
+- Find docker run flags
+    - ```$ docker run help ```
