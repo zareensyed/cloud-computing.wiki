@@ -13,3 +13,4 @@ SoftLayer is a hosting provider. Some differences from AWS: [2]
 
 1. http://blog.softlayer.com/2014/softlayer-and-aws-whats-difference
 2. https://www.quora.com/Is-IBMs-SoftLayer-platform-better-or-worse-than-AWS-and-why
+3. Free Trial http://www.softlayer.com/info/free-cloud
