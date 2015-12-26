@@ -26,3 +26,5 @@
     - ```X$: ps -aux```
 - Start, Stop or attach to a container
     - ```$ sudo docker start/stop/attach my_container```
+- Inspect a Container
+    - ``` sudo docker inspect my_container ```
