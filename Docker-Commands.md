@@ -13,6 +13,8 @@
     - ```$ docker run help ```
 - Get List of all Containers (Stopped/Running)
     - ```$ sudo docker ps -a```
+- List docker images
+    - ``` sudo docker images ```
 
 ### Container Related Commands
 
