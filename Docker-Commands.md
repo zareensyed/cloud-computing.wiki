@@ -41,3 +41,9 @@
     - ``` sudo docker rm my_container ```
 - Delete All containers
     - ``` docker rm `docker ps -a -q` ```
+
+### Building Image from DockerFile
+
+- Build command
+    - ```$cd my_image ```
+    - ```$sudo docker build -t="zareensyed/my_image_name" .
