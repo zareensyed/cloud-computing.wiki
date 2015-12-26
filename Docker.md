@@ -34,6 +34,7 @@ Reference: http://pointful.github.io/docker-intro/#/13
 #### Images
 - Docker images are files with docker souce code/ templates with run time environment
 - A Docker image is made up of filesystems layered over each other
+- Images can be layered on top of each other
 - Containers: Containers are launched from images and can contain one or more running processes
 	
 ### Docker Installation
