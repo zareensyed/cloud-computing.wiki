@@ -36,6 +36,7 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - A Docker image is made up of filesystems layered over each other
 - Images can be layered on top of each other
 - Containers: Containers are launched from images and can contain one or more running processes
+![](https://cloud.githubusercontent.com/assets/2145176/12004741/e0ba7652-ab40-11e5-9b3b-61392e9bc3d5.png)
 	
 ### Docker Installation
 - https://docs.docker.com/engine/installation/ubuntulinux/
