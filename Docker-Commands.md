@@ -24,3 +24,5 @@
     - ```X$: cat /etc/hosts```
 - Check container's processes
     - ```X$: ps -aux```
+- Start, Stop or attach to a container
+    - ```$ sudo docker start/stop/attach my_container```
