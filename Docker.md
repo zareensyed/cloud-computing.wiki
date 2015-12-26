@@ -40,6 +40,10 @@ Reference: http://pointful.github.io/docker-intro/#/13
 ![](https://cloud.githubusercontent.com/assets/2145176/12004741/e0ba7652-ab40-11e5-9b3b-61392e9bc3d5.png)
 Image: The Docker Filesystem Layers
 	
+#### Copy on write [1]
+When Docker first starts a container, the initial read-write layer is empty. As changes occur, they are applied to this layer; for example, if you want to change a file, then that file will be copied from the read-only layer below into the readwrite layer. The read-only version of the file will still exist but is now hidden underneath the copy.
+This pattern is traditionally called "copy on write" and is one of the features that makes Docker so powerful. Each read-only image layer is read-only; this image never changes. When a container is created, Docker builds from the stack of images and then adds the read-write layer on top. That layer, combined with the knowledge of the image layers below it and some configuration data, form the container.
+
 ### Docker Installation
 - https://docs.docker.com/engine/installation/ubuntulinux/
 
