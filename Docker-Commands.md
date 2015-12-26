@@ -28,6 +28,9 @@
     - ```sudo docker run --name daemon_dave -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"```
     - '-d' flag tells to detach
     - '-c' run certain command
+- View Logs of the container
+    - ```sudo docker logs my_container```
+    - ```sudo docker logs -f my_container``` (-f similar to tail)
 - Start, Stop or attach to a container
     - ```$ sudo docker start/stop/attach my_container```
 
