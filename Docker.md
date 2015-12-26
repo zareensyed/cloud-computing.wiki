@@ -38,6 +38,7 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - Containers: Containers are launched from images and can contain one or more running processes
 
 ![](https://cloud.githubusercontent.com/assets/2145176/12004741/e0ba7652-ab40-11e5-9b3b-61392e9bc3d5.png)
+Image: The Docker Filesystem Layers
 	
 ### Docker Installation
 - https://docs.docker.com/engine/installation/ubuntulinux/
@@ -47,3 +48,4 @@ Reference: http://pointful.github.io/docker-intro/#/13
 2. https://forums.docker.com/t/how-would-you-differentiate-between-docker-vs-ec2-image/1235
 3. http://blog.scottlowe.org/2014/03/11/a-quick-introduction-to-docker/
 4. http://pointful.github.io/docker-intro/#/11
+5. https://blog.codeship.com/docker-machine-compose-and-swarm-how-they-work-together/
