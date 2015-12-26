@@ -27,6 +27,7 @@
 - Creating a daemonized container
     - ```sudo docker run --name daemon_dave -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"```
     - '-d' flag tells to detach
+    - '-c' run certain command
 - Start, Stop or attach to a container
     - ```$ sudo docker start/stop/attach my_container```
 
