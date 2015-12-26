@@ -38,6 +38,7 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - Containers: Containers are launched from images and can contain one or more running processes
 
 ![](https://cloud.githubusercontent.com/assets/2145176/12004741/e0ba7652-ab40-11e5-9b3b-61392e9bc3d5.png)
+
 Image: The Docker Filesystem Layers
 	
 #### Copy on write [1]
