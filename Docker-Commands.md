@@ -33,8 +33,9 @@
     - ```sudo docker logs -f my_container``` (-f similar to tail)
 - Start, Stop or attach to a container
     - ```$ sudo docker start/stop/attach my_container```
-
 - Inspect a Container
     - ``` sudo docker inspect my_container ```
 - Remove container
     - ``` sudo docker rm my_container ```
+- Delete All containers
+    - ``` docker rm `docker ps -a -q` ```
