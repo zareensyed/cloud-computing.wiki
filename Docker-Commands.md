@@ -17,7 +17,7 @@
 ### Container Related Commands
 
 - Create an interactive container with tty support
-    - ```$sudo docker run -i -t ubuntu /bin/bash```
+    - ```$sudo docker run --name my_container -i -t ubuntu /bin/bash```
 - Container hostname
     - ```X$: hostname```
 - View hosts file
