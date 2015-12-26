@@ -31,7 +31,7 @@ Reference: http://pointful.github.io/docker-intro/#/13
 - The container has a network, IP address, and a bridge interface to talk to the local host.
 
 ### Docker Terminology
-- Images: Docker images are files with docker souce code
+- Images: Docker images are files with docker souce code/ templates with run time environment
 - Containers: Containers are launched from images and can contain one or more running processes
 	
 ### Docker Installation
