@@ -28,3 +28,5 @@
     - ```$ sudo docker start/stop/attach my_container```
 - Inspect a Container
     - ``` sudo docker inspect my_container ```
+- Remove container
+    - ``` sudo docker rm my_container ```
