@@ -46,7 +46,7 @@
 
 - Build command
     - ```$cd my_image ```
-    - ```$sudo docker build -t="zareensyed/my_image_name" .
+    - ```$sudo docker build -t="zareensyed/my_image_name" . ```
 
 #### Debug commands
 
