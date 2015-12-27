@@ -1,6 +1,7 @@
-### Docker Cheat Sheets
+### Docker Resources
 - https://github.com/wsargent/docker-cheat-sheet
 - Docker official image packaging https://github.com/docker-library
+- http://rominirani.com/2015/07/31/docker-tutorial-series-part-7-data-volumes/
 
 ### General Commands:
 - Start Docker Service
