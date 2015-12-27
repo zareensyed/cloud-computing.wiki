@@ -16,3 +16,4 @@ ZooKeeper is a centralized service for maintaining configuration information, na
 
 ### References:
 1. https://en.wikipedia.org/wiki/Apache_Mesos
+2. Comparison of container orchestration frameworks http://stackoverflow.com/questions/29198840/marathon-vs-kubernetes-vs-docker-swarm-on-mesosphere-with-docker-containers
