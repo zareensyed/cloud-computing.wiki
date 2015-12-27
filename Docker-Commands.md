@@ -55,4 +55,6 @@
     - ``` sudo docker run -t -i 997485f46ec4 /bin/bash ```
 - View how image was created
     - ```$ sudo docker history my_image ```
+- Find which port is being used by docker on the host system
+    - ```$ sudo docker ps -l```
 
