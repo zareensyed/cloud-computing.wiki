@@ -53,4 +53,6 @@
 - Debugging image creation
     - Login to the version of the image created and figure out what went wrong, for e.g. install the right library or dependency
     - ``` sudo docker run -t -i 997485f46ec4 /bin/bash ```
+- View how image was created
+    - ```$ sudo docker history my_image ```
 
