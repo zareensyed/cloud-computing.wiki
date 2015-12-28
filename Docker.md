@@ -54,3 +54,4 @@ This pattern is traditionally called "copy on write" and is one of the features 
 3. http://blog.scottlowe.org/2014/03/11/a-quick-introduction-to-docker/
 4. http://pointful.github.io/docker-intro/#/11
 5. https://blog.codeship.com/docker-machine-compose-and-swarm-how-they-work-together/
+6. List of Docker Resources https://github.com/veggiemonk/awesome-docker
