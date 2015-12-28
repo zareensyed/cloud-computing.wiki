@@ -26,5 +26,8 @@ Once a transaction has succeeded, the changes will not be lost. This doesn’t i
 transaction won’t later modify the same data; it just means that writers can be confident that
 the changes are available for the next transaction to work with as necessary.
 
+### Consistency
+Consistency essentially means that a read always returns the most recently written value.
+
 ### References
 1. http://www.amazon.com/Cassandra-Definitive-Guide-Eben-Hewitt/dp/1449390412
