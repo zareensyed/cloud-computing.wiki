@@ -14,6 +14,8 @@
     -	http://www.codeproject.com/Articles/279947/Migration-of-Relational-Data-structure-to-Cassandr
     -	Apache SQOOP
 
+### Cassandra Data Model
+![](https://cloud.githubusercontent.com/assets/2145176/12025322/abca5394-ad7b-11e5-8e7e-993c3b61c5f9.png)
 
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
