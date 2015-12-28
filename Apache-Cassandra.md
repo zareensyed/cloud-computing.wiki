@@ -3,7 +3,7 @@
 - Apache Project 2010
 
 ### Cassandra 
-Cassandra:
+- Homogeneous Cluster - No Single Point of Failure
 -	Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
 -	All nodes are the same (no master slave)
 -	Nodes communicate using a Gossip Protocol
@@ -18,6 +18,11 @@ Cassandra:
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
 
+### Debugging
+1. Diagnosing Cassandra problems in production 
+    - Video: https://www.youtube.com/watch?v=7B_w6YDYSwA&feature=youtu.be
+    - Slides: http://www.slideshare.net/planetcassandra/webinar-diagnosing-apache-cassandra-problems-in-production-41763220
+2. 
 
 ### References:
 1. http://www.datastax.com/dev/blog/what-is-the-story-with-aws-storage
