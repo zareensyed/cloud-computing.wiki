@@ -5,6 +5,7 @@ Apache Mesos is an open-source cluster manager that was developed at the Univers
 Mesos is the foundation of Marathon framework. Marathon is a popular PaaS or container orchestration system scaling to thousands of physical servers. It is fully REST based and allows canary style deploys and deployment topologies. It's written in Scala and is highly available, elastic, and distributed.
 - Service Discovery & Load Balancing
 - Deployment and Scaling
+- Automatic Failure recovery
 
 #### Marathon References
 1. http://www.lordofthejars.com/2015/04/apache-mesos-marathon-and-java-ee.html
