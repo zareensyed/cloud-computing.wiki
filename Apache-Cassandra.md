@@ -6,6 +6,7 @@
 - Homogeneous Cluster - No Single Point of Failure
 - Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
 - Cassandra is optimized for **excellent throughput on writes.**
+- Cassandra is Consistency Tunable and you can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
 -	Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
 -	Data Model
     -	Keyspace (=Database)
