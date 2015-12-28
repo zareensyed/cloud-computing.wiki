@@ -4,9 +4,8 @@
 
 ### Cassandra 
 - Homogeneous Cluster - No Single Point of Failure
+- Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
 -	Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
--	All nodes are the same (no master slave)
--	Nodes communicate using a Gossip Protocol
 -	Data Model
     -	Keyspace (=Database)
     -	Column Families (=Tables)
