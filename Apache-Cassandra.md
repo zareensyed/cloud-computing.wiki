@@ -1,6 +1,10 @@
-### Cassandra
+### Cassandra History
+- Started at Facebook
+- Apache Project 2010
+
+### Cassandra 
 Cassandra:
--	Cassandra (Masterless) vs. MongoDB (Master-Slave)
+-	Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
 -	All nodes are the same (no master slave)
 -	Nodes communicate using a Gossip Protocol
 -	Data Model
@@ -19,3 +23,4 @@ Cassandra:
 1. http://www.datastax.com/dev/blog/what-is-the-story-with-aws-storage
 2. Cassandra Course & Certification https://academy.datastax.com/courses/ds101-introduction-cassandra/introduction-relational-overview
 3. http://www.datastax.com/wp-content/uploads/2012/08/WP-IntrotoCassandra.pdf
+4. http://www.amazon.com/Cassandra-Definitive-Guide-Eben-Hewitt/dp/1449390412
