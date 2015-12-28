@@ -2,6 +2,11 @@
 - Started at Facebook
 - Apache Project 2010
 
+### Concepts
+- Consistency: All clients have the same view of the data
+- Availability: Clients can read and write at all times
+- Partition Tolerance: A system can tolerate a node being disconnected from one or other nodes
+
 ### Cassandra Features
 - Homogeneous Cluster - No Single Point of Failure
 - Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
