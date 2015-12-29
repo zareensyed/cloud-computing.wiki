@@ -37,3 +37,4 @@
 2. Cassandra Course & Certification https://academy.datastax.com/courses/ds101-introduction-cassandra/introduction-relational-overview
 3. http://www.datastax.com/wp-content/uploads/2012/08/WP-IntrotoCassandra.pdf
 4. http://www.amazon.com/Cassandra-Definitive-Guide-Eben-Hewitt/dp/1449390412
+5. Tutorials https://academy.datastax.com/tutorials
