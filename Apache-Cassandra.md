@@ -28,7 +28,9 @@
 1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
 2. The primary key may be composed of the ***partition key*** and the ***clustering columns***.
 3. The ***partition key*** is hashed and determines the node placement, the ***clustering columns*** define the order within the partition. If there are more than one columns the data is sorted by first column and then the second column and so on.
-2. To query a table you must use the ***full partition key*** in the ***WHERE*** clause.
+4. To query a table you must use the ***full partition key*** in the ***WHERE*** clause.
+5. Logical Mapping Rules: https://academy.datastax.com/courses/ds220-data-modeling/logical-mapping-rules
+
 #### Clustering columns
 1. Define order within the partition for a given partition key. The data is sorted by the clustering column value.
 2. Can be used in range queries (as the data is sorted)
