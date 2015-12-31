@@ -23,6 +23,9 @@
 ### Cassandra Data Model
 ![](https://cloud.githubusercontent.com/assets/2145176/12025322/abca5394-ad7b-11e5-8e7e-993c3b61c5f9.png)
 
+### Data Modeling Notes
+1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
+
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
 
