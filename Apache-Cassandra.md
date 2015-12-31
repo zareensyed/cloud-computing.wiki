@@ -25,6 +25,7 @@
 
 ### Data Modeling Notes
 1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
+2. To query a table you must use the ***full partition key*** in the ***WHERE*** clause.
 
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
