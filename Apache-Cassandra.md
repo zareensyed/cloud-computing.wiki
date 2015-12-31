@@ -29,6 +29,9 @@
 2. The primary key may be composed of the ***partition key*** and the ***clustering columns***.
 3. The ***partition key*** is hashed and determines the node placement, the ***clustering columns*** define the order within the partition. If there are more than one columns the data is sorted by first column and then the second column and so on.
 2. To query a table you must use the ***full partition key*** in the ***WHERE*** clause.
+#### Clustering columns
+1. Define order within the partition for a given partition key. The data is sorted by the clustering column value.
+2. Can be used in range queries (as the data is sorted)
 
 
 ### Notes
