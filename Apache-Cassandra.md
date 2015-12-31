@@ -26,7 +26,10 @@
 ![](https://cloud.githubusercontent.com/assets/2145176/12068009/7e110f34-afd2-11e5-9f4a-cbf599788dd9.png)
 ### Data Modeling Notes
 1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
+2. The primary key may be composed of the ***partition key*** and the ***clustering columns***.
+3. The ***partition key*** is hashed and determines the node placement, the ***clustering columns*** define the order within the partition. If there are more than one columns the data is sorted by first column and then the second column and so on.
 2. To query a table you must use the ***full partition key*** in the ***WHERE*** clause.
+
 
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
