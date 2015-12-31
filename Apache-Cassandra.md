@@ -22,6 +22,7 @@
 
 ### Cassandra Data Model
 ![](https://cloud.githubusercontent.com/assets/2145176/12025322/abca5394-ad7b-11e5-8e7e-993c3b61c5f9.png)
+![](https://cloud.githubusercontent.com/assets/2145176/12067925/a5574696-afd0-11e5-8fdb-ee2d4913f6a8.png)
 
 ### Data Modeling Notes
 1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
