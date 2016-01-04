@@ -16,7 +16,7 @@
 -	Data Model
     -	Keyspace (=Database)
     -	Column Families (=Tables)
-- ***Light Weight Transactions***: Check a validation condition before updating
+- ***Light Weight Transactions***: Check a validation condition before updating, for e.g. to avoid a duplicate insert use: INSERT ... IF NOT EXISTS.
 - ***Aggregation Functions:*** Cassandra only supports "Counts" in current version, others (SUM, MIN, MAX, AVG) will be introduced soon. Some alternatives are available by using counters.
 
 ### Cassandra Data Model
