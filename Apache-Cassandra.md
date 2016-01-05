@@ -7,6 +7,8 @@
 - No Single Point of Failure (No Master Slave architecture)
 - High Scalable and supports multi-data center replication
 - Highly Available
+- Scale out rather than Scale up
+- Flexible schema
 - Cassandra is optimized for **excellent throughput on writes.**
 - **Consistency Tunable:** You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
 
@@ -22,6 +24,7 @@
 ![](https://cloud.githubusercontent.com/assets/2145176/12025322/abca5394-ad7b-11e5-8e7e-993c3b61c5f9.png)
 ![](https://cloud.githubusercontent.com/assets/2145176/12067925/a5574696-afd0-11e5-8fdb-ee2d4913f6a8.png)
 ![](https://cloud.githubusercontent.com/assets/2145176/12068009/7e110f34-afd2-11e5-9f4a-cbf599788dd9.png)
+
 ### Data Modeling Notes
 1. Define tables based on your queries and also name them accordingly for e.g. videos_by_title_year to query for videos by their titles and year
 2. The primary key may be composed of the ***partition key*** and the ***clustering columns***.
@@ -47,7 +50,8 @@
 - Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
 
 ### Related Concepts
-- Consistency: All clients have the same view of the data
+- Atomicity : All or nothing. If one part of transaction fails, entire transaction fails.
+- Consistency: All clients have the same view of the data.
 - Availability: Clients can read and write at all times
 - Partition Tolerance: A system can tolerate a node being disconnected from one or other nodes
 
