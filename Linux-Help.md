@@ -9,7 +9,7 @@
 - New session
     - ```tmux new -s myname```
 - Attach session
-    -```tmux attach -t myname```
+    - ```tmux attach -t myname```
 
 ### Resources
 
