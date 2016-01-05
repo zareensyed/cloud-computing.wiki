@@ -5,10 +5,11 @@
 ### Cassandra Highlights
 - Distributed Database for very large amounts of structured data
 - No Single Point of Failure (No Master Slave architecture)
-- High Scalable and supports multi-data center replication
+- Linear Scalability 
 - Highly Available
+- supports multi-data center replication
 - Scale out rather than Scale up
-- Flexible schema
+- Dynamic Flexible schema
 - Cassandra is optimized for **excellent throughput on writes.**
 - **Consistency Tunable:** You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
 
