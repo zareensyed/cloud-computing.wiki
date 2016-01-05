@@ -8,8 +8,17 @@
 ### tmux
 - New session
     - ```tmux new -s myname```
+- Detach session
+    - ```(CTRL+b) d```
 - Attach session
     - ```tmux attach -t myname```
+- List sessions
+    - ```tmux ls```
+- Panes Shortcuts with (CTRL + b)
+    - Vertical Split: %
+    - Horizontal Split: "
+    - Move in panes : arrows keys
+    - Scroll inside pane: [  (press 'q' to quit)
 
 ### Resources
 
