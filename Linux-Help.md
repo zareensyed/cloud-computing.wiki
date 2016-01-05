@@ -15,10 +15,10 @@
 - List sessions
     - ```tmux ls```
 - Panes Shortcuts with (CTRL + b)
-    - Vertical Split: %
-    - Horizontal Split: "
-    - Move in panes : arrows keys
-    - Scroll inside pane: [  (press 'q' to quit)
+    - Vertical Split: **%**
+    - Horizontal Split: **"**
+    - Move in panes : **arrow keys**
+    - Scroll inside pane: **[**  (press **q** to quit)
 
 ### Resources
 
