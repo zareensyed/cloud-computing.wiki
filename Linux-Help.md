@@ -20,6 +20,15 @@
     - Move in panes : **arrow keys**
     - Scroll inside pane: **[**  (press **q** to quit)
 
+### Nano Shortcuts
+- Ctrl+X Exit the editor. If you've edited text without saving, you'll be prompted as to whether you really want to exit.
+- Ctrl+K Cut a line into the clipboard. You can press this repeatedly to copy multiple lines, which are then stored as one chunk.
+- Ctrl+U Uncut text, or rather, paste it from the clipboard. Note that after a Justify operation, this turns into unjustify.
+- Ctrl+J Justify (fill out) a paragraph of text. By default, this reflows text to match the width of the editing window.
+- Ctrl+W Find a word or phrase. At the prompt, use the cursor keys to go through previous search terms, or hit Ctrl+R to move into replace mode. Alternatively you can hit Ctrl+T to go to a specific line.
+- Ctrl+C Show current line number and file information.
+- Ctrl+G Get help; this provides information on navigating through files and common keyboard commands.
+
 ### Resources
 
 1. CheatSheet basic commands: http://files.fosswire.com/2007/08/fwunixref.pdf
