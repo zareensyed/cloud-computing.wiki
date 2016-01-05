@@ -48,6 +48,7 @@
 
 ### Cassandra vs. Others
 - Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
+- Cassandra values **AP** (Availability & Partition Tolerance) whereas Hbase values **CP** (Consistency & Partition Tolerance)
 
 ### Related Concepts
 - Atomicity : All or nothing. If one part of transaction fails, entire transaction fails.
