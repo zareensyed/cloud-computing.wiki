@@ -14,6 +14,7 @@
 - **Consistency Tunable:** You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
 
 ### Cassandra Internals
+- Partitioned Row Store database
 - Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
 - Data Model
     -	Keyspace (=Database)
