@@ -5,6 +5,12 @@
 - Find which services are running
     - ```$ service --status-all```
 
+### tmux
+- New session
+    - ```tmux new -s myname```
+- Attach session
+    -```tmux attach -t myname```
+
 ### Resources
 
 1. CheatSheet basic commands: http://files.fosswire.com/2007/08/fwunixref.pdf
