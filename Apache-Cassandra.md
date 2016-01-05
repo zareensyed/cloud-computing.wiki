@@ -52,7 +52,7 @@
 
 ### Related Concepts
 - **Atomicity:** All or nothing. If one part of transaction fails, entire transaction fails.
-- **Consistency:** All clients have the same view of the data. Consistency means that you guarantee that your data will be consistent; none of the constraints you have on related data will ever be violated.
+- **Consistency:** Consistency means that you guarantee that your data will be consistent; none of the constraints you have on related data will ever be violated. In distributed data systems like Cassandra, this usually means that once a writer has written, all readers will see that write.
 - **Availability:** Clients can read and write at all times
 - **Partition Tolerance:** A system can tolerate a node being disconnected from one or other nodes
 - **Isolation:** means that one transaction cannot read data from another transaction that is not yet completed. If two transactions are executing concurrently, each one will see the world as if they were executing sequentially, and if one needs to read data that is written by another, it will have to wait until the other is finished.
