@@ -1,19 +1,18 @@
-### Cassandra History
+### Cassandra Background
 - Started at Facebook
 - Apache Project 2010
 
-### Concepts
-- Consistency: All clients have the same view of the data
-- Availability: Clients can read and write at all times
-- Partition Tolerance: A system can tolerate a node being disconnected from one or other nodes
-
-### Cassandra Features
-- Homogeneous Cluster - No Single Point of Failure
-- Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
+### Cassandra Highlights
+- Distributed Database for very large amounts of structured data
+- No Single Point of Failure (Homogeneous Cluster)
+- High Scalable and supports multi-data center replication
+- Highly Available
 - Cassandra is optimized for **excellent throughput on writes.**
-- Consistency Tunable: You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
--	Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
--	Data Model
+- **Consistency Tunable:** You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
+
+### Cassandra Internals
+- Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
+- Data Model
     -	Keyspace (=Database)
     -	Column Families (=Tables)
 - ***Light Weight Transactions***: Check a validation condition before updating, for e.g. to avoid a duplicate insert use: INSERT ... IF NOT EXISTS.
@@ -43,6 +42,14 @@
     - Video: https://www.youtube.com/watch?v=7B_w6YDYSwA&feature=youtu.be
     - Slides: http://www.slideshare.net/planetcassandra/webinar-diagnosing-apache-cassandra-problems-in-production-41763220
 2. 
+
+### Cassandra vs. Others
+- Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
+
+### Related Concepts
+- Consistency: All clients have the same view of the data
+- Availability: Clients can read and write at all times
+- Partition Tolerance: A system can tolerate a node being disconnected from one or other nodes
 
 ### References:
 1. http://www.datastax.com/dev/blog/what-is-the-story-with-aws-storage
