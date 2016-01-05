@@ -4,7 +4,7 @@
 
 ### Cassandra Highlights
 - Distributed Database for very large amounts of structured data
-- No Single Point of Failure (Homogeneous Cluster)
+- No Single Point of Failure (No Master Slave architecture)
 - High Scalable and supports multi-data center replication
 - Highly Available
 - Cassandra is optimized for **excellent throughput on writes.**
