@@ -51,10 +51,12 @@
 - Cassandra values **AP** (Availability & Partition Tolerance) whereas Hbase values **CP** (Consistency & Partition Tolerance)
 
 ### Related Concepts
-- Atomicity : All or nothing. If one part of transaction fails, entire transaction fails.
-- Consistency: All clients have the same view of the data.
-- Availability: Clients can read and write at all times
-- Partition Tolerance: A system can tolerate a node being disconnected from one or other nodes
+- **Atomicity:** All or nothing. If one part of transaction fails, entire transaction fails.
+- **Consistency:** All clients have the same view of the data. Consistency means that you guarantee that your data will be consistent; none of the constraints you have on related data will ever be violated.
+- **Availability:** Clients can read and write at all times
+- **Partition Tolerance:** A system can tolerate a node being disconnected from one or other nodes
+- **Isolation:** means that one transaction cannot read data from another transaction that is not yet completed. If two transactions are executing concurrently, each one will see the world as if they were executing sequentially, and if one needs to read data that is written by another, it will have to wait until the other is finished.
+- **Durability:** means that once a transaction is complete, it is guaranteed that all of the changes have been recorded to a durable medium (such as a hard disk), and the fact that the transaction has been completed is likewise recorded.
 
 ### References:
 1. http://www.datastax.com/dev/blog/what-is-the-story-with-aws-storage
