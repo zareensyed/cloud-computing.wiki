@@ -8,7 +8,7 @@
 - Linear Scalability 
 - Highly Available
 - supports multi-data center replication
-- Scale out rather than Scale up
+- Elastic Scalability (Scale out rather than Scale up)
 - Dynamic Flexible schema
 - Cassandra is optimized for **excellent throughput on writes.**
 - **Consistency Tunable:** You can define consistency levels for individual queries which makes it very powerful (See CAP Theorem, you can tune Cassandra from being "AP" -> to being "AC")
