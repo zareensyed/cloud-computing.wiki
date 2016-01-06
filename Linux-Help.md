@@ -6,6 +6,8 @@
     - ```$ service --status-all```
 - Find specific process
     - ``` ps aux | grep cassandra```
+- Locate binary
+    - ```which python```
 
 ### tmux
 - New session
