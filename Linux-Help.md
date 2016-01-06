@@ -4,6 +4,8 @@
     - ```$ whereis curl```
 - Find which services are running
     - ```$ service --status-all```
+- Find specific process
+    - ``` ps aux | grep cassandra```
 
 ### tmux
 - New session
