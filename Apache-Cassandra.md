@@ -16,7 +16,7 @@
 ### Cassandra Internals
 - Partitioned Row Store database
 - Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
-- Cassandra only appends data and avoids reads before writes which are expensive in distributed modes
+- **Sequential IO:** Cassandra only appends data and avoids reads before writes which are expensive in distributed modes. The inserts and updates are all appended and the one with the most recent timestamp wins.
 - Data Model
     -	Keyspace (=Database)
     -	Column Families (=Tables)
