@@ -53,9 +53,9 @@
     - ``` docker rm `docker ps -a -q` ```
 
 ### Building Image from DockerFile
-
-- Build command
-    - ```$cd my_image ```
+- Create a project directory for e.g. my_image
+- Create a Dockerfile inside it
+- Build command   
     - ```$sudo docker build -t="zareensyed/my_image_name" . ```
 
 #### Debug commands
