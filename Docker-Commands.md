@@ -29,6 +29,9 @@
     - ``` sudo docker exec -i -t my_container bash ```
 - Container hostname
     - ```X$: hostname```
+- View IP address and Ports of the container
+    - IP address: ```sudo docker inspect my_container```
+    - Ports ```sudo docker ps ```
 - View hosts file
     - ```X$: cat /etc/hosts```
 - Check container's processes
