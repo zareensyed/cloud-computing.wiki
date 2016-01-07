@@ -23,8 +23,10 @@
 
 ### Container Related Commands
 
-- Create an interactive container with tty support
+- Create and Start an interactive container with tty support
     - ```$sudo docker run --name my_container -i -t ubuntu /bin/bash```
+- Attach to a running container with shell access
+    - ``` sudo docker exec -i -t my_container bash ```
 - Container hostname
     - ```X$: hostname```
 - View hosts file
