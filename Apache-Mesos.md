@@ -16,7 +16,7 @@ ZooKeeper is a centralized service for maintaining configuration information, na
 
 ### Mesos Installation (CentOS)
 - Enable EPEL http://www.cyberciti.biz/faq/installing-rhel-epel-repo-on-centos-redhat-7-x/
-- Installation Steps: http://timothysc.github.io/blog/2014/09/08/mesos-breeze/
+- Installation Steps: https://open.mesosphere.com/getting-started/install/
 
 ### References:
 1. https://en.wikipedia.org/wiki/Apache_Mesos
