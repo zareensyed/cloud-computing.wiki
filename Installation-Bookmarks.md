@@ -1,0 +1,1 @@
+- [Install chrome on CentOS](http://chrome.richardlloyd.org.uk/)
