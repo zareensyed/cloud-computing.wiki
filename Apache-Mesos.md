@@ -14,7 +14,9 @@ Mesos is the foundation of Marathon framework. Marathon is a popular PaaS or con
 ### Zookeeper (Coordinating Distributed Services)
 ZooKeeper is a centralized service for maintaining configuration information, naming, providing distributed synchronization, and providing group services. All of these kinds of services are used in some form or another by distributed applications. 
 
-
+### Mesos Installation (CentOS)
+- Enable EPEL http://www.cyberciti.biz/faq/installing-rhel-epel-repo-on-centos-redhat-7-x/
+- Installation Steps: http://timothysc.github.io/blog/2014/09/08/mesos-breeze/
 
 ### References:
 1. https://en.wikipedia.org/wiki/Apache_Mesos
