@@ -20,6 +20,13 @@ ZooKeeper is a centralized service for maintaining configuration information, na
     - Dont forget to start Zookeeper
 - Installation Test: http://frankhinek.com/setup-standalone-mesos-on-ubuntu/
 
+### Mesos Debugging Notes
+- Master
+    - Look into Mesos log file for master
+- Slave
+    - Kill Mesos Slave to start a fresh new slave in case of errors in the slave
+        - remove folder /tmp/mesos/meta/slaves/xxx_id
+
 ### References:
 1. https://en.wikipedia.org/wiki/Apache_Mesos
 2. Comparison of container orchestration frameworks http://stackoverflow.com/questions/29198840/marathon-vs-kubernetes-vs-docker-swarm-on-mesosphere-with-docker-containers
