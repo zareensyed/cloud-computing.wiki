@@ -1,1 +1,4 @@
 - [Install chrome on CentOS](http://chrome.richardlloyd.org.uk/)
+- Networking VMs
+    - http://coding4streetcred.com/blog/post/VirtualBox-Configuring-Static-IPs-for-VMs
+    - http://askubuntu.com/questions/264768/how-to-configure-static-ip-in-ubuntu-running-on-virtual-box
