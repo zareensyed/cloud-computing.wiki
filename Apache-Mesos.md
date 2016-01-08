@@ -19,6 +19,7 @@ ZooKeeper is a centralized service for maintaining configuration information, na
 - Installation Steps: https://open.mesosphere.com/getting-started/install/
     - Dont forget to start Zookeeper
 - Installation Test: http://frankhinek.com/setup-standalone-mesos-on-ubuntu/
+- ISSUE: Configure master's ip https://mail-archives.apache.org/mod_mbox/mesos-user/201502.mbox/%3CetPan.54ed7ac0.6a5f7029.41c@murandy.local%3E
 
 ### Mesos Debugging Notes
 - Master
