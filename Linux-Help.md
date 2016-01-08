@@ -8,6 +8,9 @@
     - ``` ps aux | grep cassandra```
 - Locate binary
     - ```which python```
+- Send running process to background
+    - Hit CTRL+Z
+    - type ```bg```
 
 ### Debugging
 - Check which processes are listening on which port
