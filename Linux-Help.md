@@ -9,6 +9,9 @@
 - Locate binary
     - ```which python```
 
+### Debugging
+- Check which processes are listening on which port
+    - sudo netstat -tulpn
 ### tmux
 - New session
     - ```tmux new -s myname```
