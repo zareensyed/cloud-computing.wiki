@@ -24,7 +24,8 @@ ZooKeeper is a centralized service for maintaining configuration information, na
 - Master
     - Look into Mesos log file for master
 - Slave
-    - Kill Mesos Slave to start a fresh new slave in case of errors in the slave
+    - Check service status ``` sudo service mesos-slave status ```
+    - To kill Mesos Slave to start a fresh new slave in case of errors in the slave
         - remove folder /tmp/mesos/meta/slaves/xxx_id
 
 ### References:
