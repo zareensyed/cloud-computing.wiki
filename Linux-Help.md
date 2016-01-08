@@ -11,7 +11,7 @@
 
 ### Debugging
 - Check which processes are listening on which port
-    - sudo netstat -tulpn
+    - sudo netstat -nlp
 
 ### tmux
 - New session
