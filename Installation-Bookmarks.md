@@ -2,3 +2,5 @@
 - Networking VMs
     - http://coding4streetcred.com/blog/post/VirtualBox-Configuring-Static-IPs-for-VMs
     - http://askubuntu.com/questions/264768/how-to-configure-static-ip-in-ubuntu-running-on-virtual-box
+- Mesos setup
+    - http://clogeny.com/2015/06/09/hyperscaling-applications-using-mesos-marathon/
