@@ -51,7 +51,7 @@
 1. Diagnosing Cassandra problems in production 
     - Video: https://www.youtube.com/watch?v=7B_w6YDYSwA&feature=youtu.be
     - Slides: http://www.slideshare.net/planetcassandra/webinar-diagnosing-apache-cassandra-problems-in-production-41763220
-2. 
+2. Monitoring Cassandra https://www.datadoghq.com/blog/how-to-monitor-cassandra-performance-metrics/
 
 ### Cassandra vs. Others
 - Cassandra (Masterless - completely decentralized) vs. MongoDB (Master-Slave)
