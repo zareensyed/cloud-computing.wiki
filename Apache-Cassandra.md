@@ -18,6 +18,7 @@
 - Cassandra features a peer-to-peer protocol and uses gossip to maintain and keep in sync a list of nodes that are alive or dead.
 - **What makes Cassandra fast?** 
     - **Sequential IO:** Cassandra only appends data and avoids reads before writes which are expensive in distributed modes. The inserts and updates are all appended and the one with the most recent timestamp wins. Sequential IO makes it fast. It works extremely well on SSDs.
+    - https://www.quora.com/Why-are-the-writes-of-Cassandra-executed-faster-than-MySQLs
 - **How Cassandra reads and writes data?**
     - http://docs.datastax.com/en/cassandra/2.2/cassandra/dml/dmlIntro.html
 - Data Model
