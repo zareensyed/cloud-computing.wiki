@@ -11,6 +11,8 @@
 - Send running process to background
     - Hit CTRL+Z
     - type ```bg```
+- Setup ssh login without password
+    - http://www.linuxproblem.org/art_9.html
 
 ### Debugging
 - Check which processes are listening on which port
