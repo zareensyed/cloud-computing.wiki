@@ -67,6 +67,7 @@
 
 ### Cassandra Performance Benchmarks
 - http://www.planetcassandra.org/nosql-performance-benchmarks/
+- https://www.instaclustr.com/significant-performance-improvements-with-cassandra-2-1/
 
 ### References:
 1. http://www.datastax.com/dev/blog/what-is-the-story-with-aws-storage
