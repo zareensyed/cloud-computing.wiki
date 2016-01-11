@@ -1,3 +1,9 @@
+### Installation
+- Download tar for Cassandra 2.2.4
+- Setup log directories http://wiki.apache.org/cassandra/GettingStarted
+- Start Cassandra ```CASSANDRA_HOME/bin/cassandra ```
+- Stop Cassandra using kill
+
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
     - ```sudo service cassandra start|stop|status```
