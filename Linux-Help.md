@@ -13,6 +13,7 @@
     - type ```bg```
 - Setup ssh login without password
     - http://www.linuxproblem.org/art_9.html
+    - Setup aliases https://scotch.io/quick-tips/how-to-create-an-ssh-shortcut
 
 ### Debugging
 - Check which processes are listening on which port
