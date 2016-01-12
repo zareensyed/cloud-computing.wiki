@@ -1,4 +1,11 @@
 ### Installation
+- Pre-requisite: Java 7 or 8
+- Install Java on Ubuntu
+```
+sudo add-apt-repository ppa:webupd8team/java -y
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
 - Download tar for Cassandra 2.2.4
     - http://apache.claz.org/cassandra/2.2.4/apache-cassandra-2.2.4-bin.tar.gz
 ```
