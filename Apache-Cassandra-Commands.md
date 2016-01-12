@@ -35,6 +35,7 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 
 ### CQLSH
 - http://docs.datastax.com/en/cql/3.3/cql/cql_using/useAboutCQL.html
+- WHERE clause restrictions: http://www.datastax.com/dev/blog/a-deep-look-to-the-cql-where-clause
 - Asynchronous Queries in Cassandra http://www.datastax.com/dev/blog/java-driver-async-queries
 - How to use "IN" queries in Cassandra http://stackoverflow.com/questions/26354732/is-it-possible-to-use-complex-boolean-logic-in-a-cql-query
 
