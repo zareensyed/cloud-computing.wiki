@@ -49,3 +49,4 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 - http://stackoverflow.com/questions/25858368/apache-cassandra-how-to-stress-io
 - http://techblog.netflix.com/2012/07/benchmarking-high-performance-io-with.html
 - http://techblog.netflix.com/2011/11/benchmarking-cassandra-scalability-on.html
+- yaml file and command line parameters example https://gist.github.com/tjake/fb166a659e8fe4c8d4a3
