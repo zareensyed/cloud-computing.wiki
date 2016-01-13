@@ -18,6 +18,16 @@
 ### Debugging
 - Check which processes are listening on which port
     - sudo netstat -nlp | grep xyz
+- Check port
+    - telnet ip port
+
+### String Handling
+- head/tail file
+- cat file | grep str
+- Print specific line
+    - sed -n "5p" file
+- Find Replace string
+    - sed -i 's/find/replace/g'
 
 ### tmux
 - New session
