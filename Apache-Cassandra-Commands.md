@@ -40,6 +40,9 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 - How to use "IN" queries in Cassandra http://stackoverflow.com/questions/26354732/is-it-possible-to-use-complex-boolean-logic-in-a-cql-query
 - http://mechanics.flite.com/blog/2014/01/08/the-in-operator-in-cassandra-cql/
 
+### Importing Data
+- " list index out of range " : check the line, check if you have right number of columns based on the delimiter, escape interfering characters
+
 ### Stress Test
 - http://www.datastax.com/dev/blog/improved-cassandra-2-1-stress-tool-benchmark-any-schema
 - https://docs.datastax.com/en/cassandra/2.0/cassandra/tools/toolsCStressOptions_r.html
