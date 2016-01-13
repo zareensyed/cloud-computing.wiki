@@ -26,6 +26,7 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
     - seed <IP of one or more seed nodes, it could also be the same node if it's the first in the cluster>
     - listen_address <IP address of the host node>
     - rpc_start : true
+    - rpc_address : set to ip of the curr machine if you want to enable remote access
 
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
