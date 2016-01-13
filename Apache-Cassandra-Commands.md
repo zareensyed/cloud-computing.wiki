@@ -43,3 +43,4 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 ### Stress Test
 - http://www.datastax.com/dev/blog/improved-cassandra-2-1-stress-tool-benchmark-any-schema
 - https://docs.datastax.com/en/cassandra/2.0/cassandra/tools/toolsCStressOptions_r.html
+- http://stackoverflow.com/questions/25858368/apache-cassandra-how-to-stress-io
