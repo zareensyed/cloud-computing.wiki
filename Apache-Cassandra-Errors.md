@@ -11,10 +11,16 @@ and some records after that may be present as well.
 Notes:
     - If you bring down other nodes of the cluster it gives an error "Cannot maintain consistency level of ONE"
     - Turned off 2 nodes that didn't have the replicas and started the process again, this seemed to have solved the issue
-    - Running a select count(*) query gave the error OperationTimedOut: errors={}, last_host=127.0.0.1
 ```
 - Importing data in French gave error related to NULL bytes using CQLSH, probably due to some encoding issues:
 ```
 line contains NULL byte                                                                                  │
 %d format: a number is required, not NoneType 
+```
+
+- Running a select count(*) query gave the error OperationTimedOut: errors={}, last_host=127.0.0.1
+```
+nodetool cfstats
+(check Number of Keys (estimate) line in the output)
+See: http://www.planetcassandra.org/blog/counting-key-in-cassandra/
 ```
