@@ -1,3 +1,6 @@
+### Debugging
+- check logs/system.log
+
 ### Importing Data
 - " list index out of range " : check the line, check if you have right number of columns based on the delimiter, escape interfering characters
 
