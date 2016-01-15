@@ -60,7 +60,14 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 ```
 
 ### Run a Stress Test
-```cassandra-stress user profile=cass_stress.yaml ops\(testq=1\) -node xx.xx.xx.xx ```
+- ```cassandra-stress user profile=cass_stress.yaml ops\(testq=1\) -node xx.xx.xx.xx ```
+### Stress Test References
+- http://www.datastax.com/dev/blog/improved-cassandra-2-1-stress-tool-benchmark-any-schema
+- https://docs.datastax.com/en/cassandra/2.0/cassandra/tools/toolsCStressOptions_r.html
+- http://stackoverflow.com/questions/25858368/apache-cassandra-how-to-stress-io
+- http://techblog.netflix.com/2012/07/benchmarking-high-performance-io-with.html
+- http://techblog.netflix.com/2011/11/benchmarking-cassandra-scalability-on.html
+- yaml file and command line parameters example https://gist.github.com/tjake/fb166a659e8fe4c8d4a3
 
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
@@ -78,10 +85,6 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 ### Importing Data
 - " list index out of range " : check the line, check if you have right number of columns based on the delimiter, escape interfering characters
 
-### Stress Test
-- http://www.datastax.com/dev/blog/improved-cassandra-2-1-stress-tool-benchmark-any-schema
-- https://docs.datastax.com/en/cassandra/2.0/cassandra/tools/toolsCStressOptions_r.html
-- http://stackoverflow.com/questions/25858368/apache-cassandra-how-to-stress-io
-- http://techblog.netflix.com/2012/07/benchmarking-high-performance-io-with.html
-- http://techblog.netflix.com/2011/11/benchmarking-cassandra-scalability-on.html
-- yaml file and command line parameters example https://gist.github.com/tjake/fb166a659e8fe4c8d4a3
+### Cassandra Java Driver
+- http://www.datastax.com/dev/blog/java-driver-async-queries
+
