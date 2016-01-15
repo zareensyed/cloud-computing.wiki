@@ -1,0 +1,16 @@
+### Importing Data
+- " list index out of range " : check the line, check if you have right number of columns based on the delimiter, escape interfering characters
+- Importing large number of records using CQLSH on a 5 node cluster with replication factor of 3 repeatedly have following error.
+```
+<ErrorMessage code=1100 [Coordinator node timed out waiting for replica nodes'
+[responses] message="Operation timed out - received only 0 responses.">
+Aborting import at record #1784317. Previously inserted records are still pres
+and some records after that may be present as well.
+```
+    - If you bring down other nodes of the cluster it gives an error "Cannot maintain consistency level of ONE"
+    - Turned off 2 nodes that didn't have the replicas and started the process again, this seemed to have solved the issue
+- Importing data in French gave error related to NULL bytes using CQLSH, probably due to some encoding issues:
+```
+line contains NULL byte                                                                                  │
+%d format: a number is required, not NoneType 
+```
