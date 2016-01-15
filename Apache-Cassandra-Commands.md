@@ -85,6 +85,15 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 
 ### Importing Data
 - " list index out of range " : check the line, check if you have right number of columns based on the delimiter, escape interfering characters
+- Importing large number of records using CQLSH on a 5 node cluster repeatedly have following error, one solution is for loading bring down other nodes in the cluster and do it on a single node cluster if possible.
+<ErrorMessage code=1100 [Coordinator node timed out waiting for replica nodes'
+```
+[responses] message="Operation timed out - received only 0 responses.">
+Aborting import at record #1784317. Previously inserted records are still pres
+and some records after that may be present as well.
+```
+
+- Importing data in French gave error related to NULL bytes
 
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
