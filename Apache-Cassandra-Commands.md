@@ -94,9 +94,11 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 Aborting import at record #1784317. Previously inserted records are still pres
 and some records after that may be present as well.
 ```
-
-- Importing data in French gave error related to NULL bytes
-
+- Importing data in French gave error related to NULL bytes using CQLSH, probably due to some encoding issues:
+```
+line contains NULL byte                                                                                  │
+%d format: a number is required, not NoneType 
+```
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
 
