@@ -17,11 +17,12 @@
 - Directory size
     - du -sh
 
-### Debugging
+### Debugging & Networking
 - Check which processes are listening on which port
     - sudo netstat -nlp | grep xyz
 - Check port
     - telnet ip port
+- http://javarevisited.blogspot.sg/2010/10/basic-networking-commands-in-linuxunix.html
 
 ### String Handling
 - head/tail file
@@ -46,6 +47,7 @@
     - Move in panes : **arrow keys**
     - Scroll inside pane: **[**  (press **q** to quit)
     - Zoom : Select your pane then 'z' to zoom in as well as out
+
 ### Nano Shortcuts
 - Ctrl+X Exit the editor. If you've edited text without saving, you'll be prompted as to whether you really want to exit.
 - Ctrl+K Cut a line into the clipboard. You can press this repeatedly to copy multiple lines, which are then stored as one chunk.
