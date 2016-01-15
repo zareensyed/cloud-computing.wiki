@@ -23,9 +23,9 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 - Stop Cassandra using kill
 - To do a fresh restart of Cassandra delete everything in the data directory
 - Set Cassandra.yaml properties
-    - seed <IP of one or more seed nodes, it could also be the same node if it's the first in the cluster>
-    - listen_address <IP address of the host node>
-    - rpc_start : true
+    - set seed: <IP of one or more seed nodes, it could also be the same node if it's the first in the cluster>
+    - listen_address <IP address of the host node, dont use localhost>
+    - start_rpc : true
     - rpc_address : set to ip of the curr machine if you want to enable remote access
 
 ### Useful Commands
