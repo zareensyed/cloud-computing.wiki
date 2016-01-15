@@ -59,6 +59,8 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 
 ```
 
+### Run a Stress Test
+```cassandra-stress user profile=cass_stress.yaml ops\(testq=1\) -node xx.xx.xx.xx ```
 
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
