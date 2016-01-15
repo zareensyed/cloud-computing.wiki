@@ -7,11 +7,13 @@ sudo add-apt-repository ppa:webupd8team/java -y
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
 sudo apt-get install oracle-java8-set-default # set paths
+java -version
 ```
 #### Install Java CentOS
 ```
 sudo wget --no-cookies --no-check-certificate --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com%2F; oraclelicense=accept-securebackup-cookie" "http://download.oracle.com/otn-pub/java/jdk/8u66-b17/jdk-8u66-linux-x64.rpm"
 sudo rpm -ivh jdk-8u66-linux-x64.rpm
+java -version
 ```
 - Download tar for Cassandra 2.2.4
     - http://apache.claz.org/cassandra/2.2.4/apache-cassandra-2.2.4-bin.tar.gz
