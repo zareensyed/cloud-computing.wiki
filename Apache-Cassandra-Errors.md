@@ -19,6 +19,7 @@ line contains NULL byte                                                         
 ```
 
 - Running a select count(*) query gave the error OperationTimedOut: errors={}, last_host=127.0.0.1
+    - get an approximate count using nodetool cfstats
 ```
 nodetool cfstats
 (check Number of Keys (estimate) line in the output)
