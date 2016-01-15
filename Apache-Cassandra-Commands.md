@@ -61,6 +61,7 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 
 ### Run a Stress Test
 - ```cassandra-stress user profile=cass_stress.yaml ops\(testq=1\) -node xx.xx.xx.xx ```
+
 ### Stress Test References
 - http://www.datastax.com/dev/blog/improved-cassandra-2-1-stress-tool-benchmark-any-schema
 - https://docs.datastax.com/en/cassandra/2.0/cassandra/tools/toolsCStressOptions_r.html
