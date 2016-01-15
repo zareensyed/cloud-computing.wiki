@@ -45,6 +45,20 @@ echo 'export CASSANDRA_HOME=~/cassandra/apache-cassandra-2.2.4' >> ~/.bashrc
 echo 'export PATH=$PATH:$CASSANDRA_HOME/bin:$CASSANDRA_HOME/tools/bin' >> ~/.bashrc
 source ~/.bashrc
 ```
+#### Test Installation
+- run ```nodetool status ```
+- It should give you output like below
+```
+Datacenter: datacenter1
+=======================
+Status=Up/Down
+|/ State=Normal/Leaving/Joining/Moving
+--  Address      Load       Tokens       Owns    Host ID                               Rack
+UN  x.x.x.x  4.11 GB    256          ?       40f554c6-d3ef-4a7c-87a9-28e35335eebe  rack1
+UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab95586  rack1
+
+```
+
 
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
