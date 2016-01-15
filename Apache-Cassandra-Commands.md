@@ -39,6 +39,7 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
 ```
 echo 'export CASSANDRA_HOME=~/cassandra/apache-cassandra-2.2.4' >> ~/.bashrc 
 echo 'export PATH=$PATH:$CASSANDRA_HOME/bin:$CASSANDRA_HOME/tools/bin' >> ~/.bashrc
+source ~/.bashrc
 ```
 
 ### Useful Commands
