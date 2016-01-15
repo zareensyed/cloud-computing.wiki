@@ -75,6 +75,8 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
     - ```sudo service cassandra start|stop|status```
 - Node status
     - ```nodetool status```
+- Kill all Cassandra processes
+    - ``` pkill -f cassandra ```
 
 ### CQLSH
 - http://docs.datastax.com/en/cql/3.3/cql/cql_using/useAboutCQL.html
