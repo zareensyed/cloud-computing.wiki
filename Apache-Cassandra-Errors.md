@@ -7,11 +7,11 @@
 [responses] message="Operation timed out - received only 0 responses.">
 Aborting import at record #1784317. Previously inserted records are still pres
 and some records after that may be present as well.
-```
 
+Notes:
     - If you bring down other nodes of the cluster it gives an error "Cannot maintain consistency level of ONE"
     - Turned off 2 nodes that didn't have the replicas and started the process again, this seemed to have solved the issue
-
+```
 - Importing data in French gave error related to NULL bytes using CQLSH, probably due to some encoding issues:
 ```
 line contains NULL byte                                                                                  │
