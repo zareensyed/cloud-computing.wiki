@@ -35,6 +35,11 @@ By default, Cassandra will write its logs in /var/log/cassandra/. Make sure this
     - listen_address <IP address of the host node, dont use localhost>
     - start_rpc : true
     - rpc_address : set to ip of the curr machine if you want to enable remote access
+- Set Cassandra Home in your bashrc file
+```
+echo 'export CASSANDRA_HOME=~/cassandra/apache-cassandra-2.2.4' >> ~/.bashrc 
+echo 'export PATH=$PATH:$CASSANDRA_HOME/bin:$CASSANDRA_HOME/tools/bin' >> ~/.bashrc
+```
 
 ### Useful Commands
 - Start/Stop/Status of Cassandra service
