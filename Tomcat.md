@@ -7,9 +7,9 @@
 - Create Debug Configurations
     - Debug Configurations -> Apache Tomcat -> (Select your runtime environment that you created in prev. step)
     - Edit "source" tab to include your project sources
-- Go to Servers tab in Eclipse (next to console) and start your tomcat server
-- Right click on your webapp project and click "Debug on Server"
-- check tomcat/webapps folder if the war has been extracted, if not, clean tomcat (webapp, work, conf/Catalina) and drop the war manually
+- Go to Servers tab in Eclipse (next to console) and start your tomcat server in debug mode (click debug)
+- Set break points in your app
+- clean tomcat (webapp/*, work/*, conf/Catalina.* ) and drop your war manually
 
 ### Issues
 - Resolve 404 Error in Tomcat running from Eclipse
