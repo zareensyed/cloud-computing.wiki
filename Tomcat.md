@@ -3,3 +3,7 @@
 
 ### Issues
 - Resolve 404 Error in Tomcat running from Eclipse
+- If app does not get deployed try the following:
+-- clean restart: remove app ref from webapps, conf/Catalina, work and restart
+- start tomcat in eclipse and then drop the war into the webapps directory, it will enable app startup debugging
+
