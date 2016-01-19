@@ -44,6 +44,7 @@
 2. Can be used in range queries (as the data is sorted)
 
 ### Cassandra Counters
+- Cassandra Counters are not completely consistent and can't be used for banking operations: http://datastrophic.io/evaluating-cassandra-2-1-counters-consistency/
 - Cassandra Counters are not exact: http://stackoverflow.com/questions/14742221/cassandra-get-incremented-value
 - Implementing atomic counters: http://www.slideshare.net/edwardcapriolo/counters-for-realtime-statistics?next_slideshow=1
 
