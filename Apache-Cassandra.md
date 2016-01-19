@@ -43,6 +43,9 @@
 1. Define order within the partition for a given partition key. The data is sorted by the clustering column value.
 2. Can be used in range queries (as the data is sorted)
 
+### Cassandra Counters
+- Cassandra Counters are not exact: http://stackoverflow.com/questions/14742221/cassandra-get-incremented-value
+- Implementing atomic counters: http://www.slideshare.net/edwardcapriolo/counters-for-realtime-statistics?next_slideshow=1
 
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
