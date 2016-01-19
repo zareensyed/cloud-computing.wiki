@@ -75,3 +75,4 @@
 3. http://www.datastax.com/wp-content/uploads/2012/08/WP-IntrotoCassandra.pdf
 4. http://www.amazon.com/Cassandra-Definitive-Guide-Eben-Hewitt/dp/1449390412
 5. Tutorials https://academy.datastax.com/tutorials
+6. Advice with Cassandra Drivers https://ahappyknockoutmouse.wordpress.com/2014/11/12/246/
