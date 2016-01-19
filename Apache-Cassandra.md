@@ -48,6 +48,10 @@
 - Cassandra Counters are not exact: http://stackoverflow.com/questions/14742221/cassandra-get-incremented-value
 - Implementing atomic counters: http://www.slideshare.net/edwardcapriolo/counters-for-realtime-statistics?next_slideshow=1
 
+### Cassandra java driver
+- http://grokbase.com/t/cassandra/user/1437qkx0pg/driver-documentation-questions
+
+
 ### Notes
 1. Most Cassandra clusters built in AWS should use ephemeral storage rather than EBS [1].
 
