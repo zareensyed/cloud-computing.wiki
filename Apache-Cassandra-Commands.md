@@ -90,6 +90,7 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 - Selecting based on a non-key column (use Allow Filtering)
     - http://www.datastax.com/dev/blog/allow-filtering-explained-2
 - Consistently counting using light weight transactions https://github.com/eigengo/opensourcejournal/blob/master/2014.1/cassandra-transactions/lightweight-transactions.md
+- Updating multiple tables in a transaction is an issue http://qnalist.com/questions/5930982/writing-to-multiple-tables
 
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
