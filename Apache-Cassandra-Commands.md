@@ -89,6 +89,7 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
     - http://stackoverflow.com/questions/29836965/issue-in-full-table-scan-in-cassandra
 - Selecting based on a non-key column (use Allow Filtering)
     - http://www.datastax.com/dev/blog/allow-filtering-explained-2
+- Consistently counting using light weight transactions https://github.com/eigengo/opensourcejournal/blob/master/2014.1/cassandra-transactions/lightweight-transactions.md
 
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
