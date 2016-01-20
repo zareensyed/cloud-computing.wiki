@@ -95,3 +95,5 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
 
+### Data Import
+- Convert id's to uuids http://stackoverflow.com/questions/17226981/how-to-migrate-complex-rails-database-to-use-uuid-primary-keys-postgresql
