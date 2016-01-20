@@ -84,8 +84,11 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 - Asynchronous Queries in Cassandra http://www.datastax.com/dev/blog/java-driver-async-queries
 - How to use "IN" queries in Cassandra http://stackoverflow.com/questions/26354732/is-it-possible-to-use-complex-boolean-logic-in-a-cql-query
 - http://mechanics.flite.com/blog/2014/01/08/the-in-operator-in-cassandra-cql/
-- Scanning through all partitions in the table http://www.myhowto.org/bigdata/2013/11/04/scanning-the-entire-cassandra-column-family-with-cql/
-- http://stackoverflow.com/questions/29836965/issue-in-full-table-scan-in-cassandra
+- Scanning through all partitions in the table 
+    - http://www.myhowto.org/bigdata/2013/11/04/scanning-the-entire-cassandra-column-family-with-cql/
+    - http://stackoverflow.com/questions/29836965/issue-in-full-table-scan-in-cassandra
+- Selecting based on a non-key column (use Allow Filtering)
+    - http://www.datastax.com/dev/blog/allow-filtering-explained-2
 
 ### Cassandra Java Driver
 - http://www.datastax.com/dev/blog/java-driver-async-queries
