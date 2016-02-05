@@ -78,7 +78,7 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
 - Kill all Cassandra processes
     - ``` pkill -f cassandra ```
 
-### CQLSH
+### CQL
 - http://docs.datastax.com/en/cql/3.3/cql/cql_using/useAboutCQL.html
 - WHERE clause restrictions: http://www.datastax.com/dev/blog/a-deep-look-to-the-cql-where-clause
 - Asynchronous Queries in Cassandra http://www.datastax.com/dev/blog/java-driver-async-queries
@@ -89,9 +89,13 @@ UN  x.x.x.x  4.08 GB    256          ?       90984c16-3d1c-41fb-8a02-57bbaab9558
     - http://stackoverflow.com/questions/29836965/issue-in-full-table-scan-in-cassandra
 - Selecting based on a non-key column (use Allow Filtering)
     - http://www.datastax.com/dev/blog/allow-filtering-explained-2
-- Consistently counting using light weight transactions https://github.com/eigengo/opensourcejournal/blob/master/2014.1/cassandra-transactions/lightweight-transactions.md
 - Updating multiple tables in a transaction is an issue http://qnalist.com/questions/5930982/writing-to-multiple-tables
 - Update rows without using full primary key http://stackoverflow.com/questions/30168264/using-secondary-indexes-to-update-rows-in-cassandra-2-1
+
+### Implementing Distributed Functionality
+- Fully Consistent counting using light weight transactions          - https://github.com/eigengo/opensourcejournal/blob/master/2014.1/cassandra-transactions/lightweight-transactions.md
+- Leader Election
+    - http://www.datastax.com/dev/blog/consensus-on-cassandra
 
 ### Notes about keys
 - UPDATE/INSERT/UPSERT requires full primary key (partition key and clustering columns)
