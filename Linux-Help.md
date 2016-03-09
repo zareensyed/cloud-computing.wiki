@@ -23,6 +23,8 @@
 - Check port
     - telnet ip port
 - http://javarevisited.blogspot.sg/2010/10/basic-networking-commands-in-linuxunix.html
+- Memory - Which processes are using most memory
+    - ``` ps aux --sort=-%mem | awk 'NR<=10{print $0}' ```
 
 ### String Handling
 - head/tail file
