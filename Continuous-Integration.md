@@ -11,3 +11,6 @@ chmod g+s `find . -type d`                # New files get group id of directory
 ```
 
 - Jenkins Setup
+
+- Git integration with Jenkins
+    - setup post-receive hook to notify jenkins whenever there is a change in the repo
