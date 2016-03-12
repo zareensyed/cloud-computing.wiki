@@ -12,7 +12,7 @@
 
 - Jenkins Setup
 
-- Git integration with Jenkins
+- Git and Jenkins integration
     - setup post-receive hook to notify jenkins whenever there is a change in the repo
         - Create $gitrepo/.git/hooks/post-receive
         - add content (ensure that username and apitoken are url encoded, get api token from jenkins user configuration)
@@ -23,13 +23,4 @@
         - chmod +x post-receive
     - Add git users to jenkins group ``` sudo usermod -a -G jenkins username ```
     - delete branches with a prefix after build completes
-    ```
-    #!/bin/bash
-    # Remove all local branches that start with a prefix.
-    # $1 - The prefix to match.
-    # Example: delete-local-branches-regex-prefix.sh alanmac
-    for i in $(git branch | tr -d ' ' | egrep "^${1}")
-    do
-      git branch -D "${i}"
-    done
-    ```
+        - add a post build shell script to delete already merged branches with master branch
