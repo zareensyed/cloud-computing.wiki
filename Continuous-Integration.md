@@ -21,6 +21,7 @@
         curl -X POST http://username:apitoken@jenkinserver:8080/job/job_name/build?delay=0sec
         ```
         - chmod +x post-receive
+    - Add git users to jenkins group ``` sudo usermod -a -G jenkins username ```
     - delete branches with a prefix after build completes
     ```
     #!/bin/bash
