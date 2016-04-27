@@ -2,6 +2,18 @@
 - Started at Facebook
 - Apache Project 2010
 
+### Why Cassandra? [7]
+1. Extremely Fault Tolerant
+   - Provides **masterless cluster**, there is **no single point of failure**.
+   - Users will never know if a server, an entire rack of servers, or even if an entire data center fails.
+   - Due to masterless nature, there is **no down time** in performing rolling upgrades or other routine maintenance.
+2. Reduced Administrative Overhead
+    - Relatively **easy to administer**, compared to other databases the administration costs in time and money are very low.
+3. Fast Reads and Extremely Fast Writes (Linearly Scalable)
+    - Extremely fast, linearly scalable writes
+    - Also provides very fast reads. The key to fast reads is a proper data model.
+    - Lastly, Cassandra delivers **linear scalability** which means if you know the write performance on a single server you can easily calculate how many servers to add to your cluster to get the required performance levels.
+
 ### Cassandra Highlights
 - Distributed Database for very large amounts of structured data
 - No Single Point of Failure (No Master Slave architecture)
@@ -86,3 +98,4 @@
 4. http://www.amazon.com/Cassandra-Definitive-Guide-Eben-Hewitt/dp/1449390412
 5. Tutorials https://academy.datastax.com/tutorials
 6. Advice with Cassandra Drivers https://ahappyknockoutmouse.wordpress.com/2014/11/12/246/
+7. http://exponential.io/blog/2015/01/13/5-reasons-why-you-should-use-cassandra/
