@@ -12,6 +12,8 @@
     - Hit CTRL+Z
     - type ```bg```
 - Setup ssh login without password
+    - Create public key if not present: ```ssh-keygen```
+    - ``` cat ~/.ssh/id_rsa.pub | ssh -p 22 zsyed@asg64.pok.ibm.com "cat - >> ~/.ssh/authorized_keys" ```
     - http://www.linuxproblem.org/art_9.html
     - Setup aliases https://scotch.io/quick-tips/how-to-create-an-ssh-shortcut
 - Directory size
