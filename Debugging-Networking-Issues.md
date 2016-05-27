@@ -11,5 +11,6 @@
     - show rules with line numbers: ```iptables -nL --line-numbers```
     - open port: ``` sudo iptables -A INPUT -p tcp --dport <PORT> -j ACCEPT ```
     - insert rule at specific line ``` sudo iptables -I INPUT {line} -i lo -p tcp --dport <PORT> -j ACCEPT ```
+
 #### References
 1. nmap: http://gree2.github.io/tool/2015/04/11/tool-nmap
