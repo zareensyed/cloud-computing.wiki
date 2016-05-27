@@ -5,5 +5,5 @@
 3. netstat 
     - ``` netstat -nlp```
 4. nmap
-    - ```nmap –p portnumber hostname```
-    - ```sudo nmap -sT -p- hostname```
+    - Show specific port: ```nmap –p portnumber hostname```
+    - Show all open TCP ports: ```sudo nmap -sT -p- hostname```
