@@ -6,4 +6,4 @@
     - ``` netstat -nlp```
 4. nmap
     - ```nmap –p portnumber hostname```
-    - ```sudo nmap -sT -sU -p- hostname```
+    - ```sudo nmap -sT -p- hostname```
