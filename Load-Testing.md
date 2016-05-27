@@ -1,0 +1,9 @@
+#### Distributed Jmeter
+- Follow instructions in:
+    - https://rolfje.wordpress.com/2012/02/16/distributed-jmeter-through-vpn-and-ssl/
+- Make sure you open ports using "eth0" interface
+- Test that ports are open from other machine using telnet
+- Check jmeter log file on slave /bin/jmeter-server.log
+    - jmeter.engine.RemoteJMeterEngineImpl: Remote client host: x.x.x.x
+- Check jmeter log file on master /bin/jmeter.log
+    - jmeter.engine.DistributedRunner: Starting remote engines 
