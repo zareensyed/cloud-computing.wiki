@@ -1,4 +1,4 @@
-#### Distributed Jmeter
+#### Set up Distributed Jmeter
 - Follow instructions in:
     - https://rolfje.wordpress.com/2012/02/16/distributed-jmeter-through-vpn-and-ssl/
 - Make sure you open ports using "eth0" interface
