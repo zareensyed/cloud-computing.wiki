@@ -11,8 +11,9 @@
 - start jmeter
     - export JVM_ARGS="-Djava.rmi.server.hostname=localhost"
     - bin/jmeter.sh
+- make sure you copy any referenced data files on specified paths on all slave nodes
 - jmeter gui -> Run -> Remote Start -> 10.109.223.136
-- make sure you copied any referenced data files on specified paths on all slave nodes
+
 
 #### Set up Distributed Jmeter Notes
 - Follow instructions in:
