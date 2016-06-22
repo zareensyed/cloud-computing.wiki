@@ -4,9 +4,9 @@
     - remote_hosts=10.109.223.136,10.103.201.21,10.109.52.233
     - client.rmi.localport=51000
 - ssh into all slave nodes (start vpn in sl env)
-    - ssh -R 51000:localhost:51000 cloudadmin@10.109.223.136
-    - ssh -R 51000:localhost:51000 cloudadmin@10.103.201.21
-    - ssh -R 51000:localhost:51000 cloudadmin@10.109.52.233
+    - ```ssh -R 51000:localhost:51000 cloudadmin@10.109.223.136```
+    - ```ssh -R 51000:localhost:51000 cloudadmin@10.103.201.21```
+    - ```ssh -R 51000:localhost:51000 cloudadmin@10.109.52.233```
 - start jmeter
     - export JVM_ARGS="-Djava.rmi.server.hostname=localhost"
     - bin/jmeter.sh
