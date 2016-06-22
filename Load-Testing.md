@@ -37,6 +37,7 @@ sudo iptables -I INPUT 3 -i eth0 -p udp --dport 1099 -j ACCEPT
 ##### Errors
 - error while loading shared libraries: libXft.so.2:
     - ```sudo apt-get install libxft2 libxft2:i386 lib32ncurses5```
+
 #### IP Tables Help
 ```
 sudo iptables -h
