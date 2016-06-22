@@ -1,6 +1,7 @@
 
 #### Setup Jmeter Master for SL-Dev
 - Master and slaves should use the same Jmeter version, the current version setup in SL is: apache-jmeter-2.13
+    - https://archive.apache.org/dist/jmeter/binaries/apache-jmeter-2.13.tgz
 - Add following properties in bin/jmeter.properties
     - remote_hosts=10.109.223.136,10.103.201.21,10.109.52.233
     - client.rmi.localport=51000
