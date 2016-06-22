@@ -1,4 +1,18 @@
-#### Set up Distributed Jmeter
+
+#### Setup Jmeter Master for SL-Dev
+- Add following properties in bin/jmeter.properties
+    - remote_hosts=10.109.223.136,10.103.201.21,10.109.52.233
+    - client.rmi.localport=51000
+- ssh into all slave nodes (start vpn in sl env)
+    - ssh -R 51000:localhost:51000 cloudadmin@10.109.223.136
+    - ssh -R 51000:localhost:51000 cloudadmin@10.103.201.21
+    - ssh -R 51000:localhost:51000 cloudadmin@10.109.52.233
+- start jmeter
+    - export JVM_ARGS="-Djava.rmi.server.hostname=localhost"
+    - bin/jmeter.sh
+- jmeter gui -> Run -> Remote Start -> 10.109.223.136
+
+#### Set up Distributed Jmeter Notes
 - Follow instructions in:
     - https://rolfje.wordpress.com/2012/02/16/distributed-jmeter-through-vpn-and-ssl/
     - https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf
@@ -10,6 +24,8 @@
     - jmeter.engine.RemoteJMeterEngineImpl: Remote client host: x.x.x.x
 - Check jmeter log file on master /bin/jmeter.log
     - jmeter.engine.DistributedRunner: Starting remote engines 
+- start jmeter slave
+    - JMETER_HOME/bin$ SERVER_PORT=4000 ./jmeter-server
 
 #### IP Tables Help
 ```
